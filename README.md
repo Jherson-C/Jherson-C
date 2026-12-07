@@ -1,5 +1,4 @@
 Estudiante de **Ingeniería de Sistemas Computacionales** en la Universidad Privada del Norte (UPN), Lima, Perú.
-Me gusta construir cosas completas: desde el backend y la app hasta el hardware y la infraestructura donde corren.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-jhersoncahuana-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/jhersoncahuana)
 [![Correo](https://img.shields.io/badge/Correo-jher9926%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:jher9926@gmail.com)

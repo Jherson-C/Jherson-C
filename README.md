@@ -10,7 +10,7 @@ Estudiante de **Ingeniería de Sistemas Computacionales** en la Universidad Priv
 ### [SismoTriaje](https://github.com/Jherson-C/SismoTriaje) · ConstruThon 2026
 App para que una familia revise su casa con el celular antes y después de un sismo. Dos agentes de IA analizan las fotos y citan la norma técnica peruana, y un ingeniero valida cada caso desde un panel ordenado por prioridad.
 Mi parte: backend, agentes de IA e infraestructura.
-`FastAPI` `React` `Supabase` `Groq` `Gemini` `Capacitor` · [Probar la app](https://sismotriaje.netlify.app)
+`FastAPI` `React` `Supabase` `Groq` `Gemini` `Capacitor`
 
 ### [Guante Traductor LSP](https://github.com/Jherson-C/guante-app) · Taller de Robótica
 Dos guantes con sensores de flexión y acelerómetro que reconocen la Lengua de Señas Peruana y la convierten en voz. La otra persona responde hablando y su voz se transcribe en una pantalla sobre una base giratoria.

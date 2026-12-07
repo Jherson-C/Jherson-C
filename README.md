@@ -20,10 +20,6 @@ Dos guantes con sensores de flexión y acelerómetro que reconocen la Lengua de 
 Red empresarial virtual con seis servidores: firewall, dominio de Active Directory, servidor de archivos, web con HTTPS y monitoreo centralizado.
 `pfSense` `Windows Server` `Active Directory` `Ubuntu Server` `Nginx` `Zabbix`
 
-### Fixora · Soluciones Web
-Sistema web para gestionar incidencias y mantenimiento de infraestructura tecnológica, con API REST segura y panel web. Proyecto en equipo (repositorio privado).
-`Spring Boot` `Angular` `JWT`
-
 ---
 
 ## 🛠️ Tecnologías

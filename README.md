@@ -1,4 +1,4 @@
-# Hola, soy Jherson Cahuana 👋
+# Hola, soy Jherson
 
 Estudiante de **Ingeniería de Sistemas Computacionales** en la Universidad Privada del Norte (UPN), Lima, Perú.
 Me gusta construir cosas completas: desde el backend y la app hasta el hardware y la infraestructura donde corren.

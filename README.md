@@ -10,7 +10,7 @@ Me gusta construir cosas completas: desde el backend y la app hasta el hardware 
 
 ## 🚀 Proyectos destacados
 
-### [SismoTriaje](https://github.com/Jherson-C/ct-097-sismotriaje) · ConstruThon 2026
+### [SismoTriaje](https://github.com/Jherson-C/SismoTriaje) · ConstruThon 2026
 App para que una familia revise su casa con el celular antes y después de un sismo. Dos agentes de IA analizan las fotos y citan la norma técnica peruana, y un ingeniero valida cada caso desde un panel ordenado por prioridad.
 Mi parte: backend, agentes de IA e infraestructura.
 `FastAPI` `React` `Supabase` `Groq` `Gemini` `Capacitor` · [Probar la app](https://sismotriaje.netlify.app)
